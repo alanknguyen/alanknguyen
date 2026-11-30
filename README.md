@@ -1,6 +1,6 @@
 ### About
 
-I'm a junior research engineer at Boston University working on robot learning, robot perception, and machine vision systems. I'm advised by [Wenchao Li](https://sites.bu.edu/depend/people/wenchao-li) in the [Dependable Computing Lab](https://sites.bu.edu/depend/) and co-advised by [Eshed Ohn-Bar](https://www.bu.edu/eng/profile/ohn-bar-eshed/) in the [Human-to-Everything (H2X) Lab](https://eshed1.github.io/). Please reach out to me via email.
+I'm a junior research engineer at Boston University working on robot learning, robot perception, and machine vision systems. I'm advised by [Wenchao Li](https://sites.bu.edu/depend/people/wenchao-li) in the [Dependable Computing Lab](https://sites.bu.edu/depend/). Please reach out to me via email.
 Check out my website for course notes.
 
 My work includes training and evaluating end-to-end driving policies in CARLA and making VLAs more generalizable to many robotics platforms.
