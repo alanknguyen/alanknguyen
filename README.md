@@ -1,15 +1,10 @@
 ### About
 
 I'm a junior research engineer at Boston University working on robot learning, robot perception, and machine vision systems. I'm advised by [Wenchao Li](https://sites.bu.edu/depend/people/wenchao-li) in the [Dependable Computing Lab](https://sites.bu.edu/depend/). Please reach out to me via email.
-Check out my website for course notes.
-
-My work includes training and evaluating end-to-end driving policies in CARLA and making VLAs more generalizable to many robotics platforms.
 
 I graduated from BU in 2025 with dual degrees in Physics and Computer Science. As an undergraduate, I was lucky to be advised by [Lei Tian](https://www.bu.edu/eng/profile/lei-tian/) in computational imaging and [Luca Dal Negro](https://www.bu.edu/eng/profile/luca-dal-negro/) in nanophotonics. I've also been an ML engineering intern at [Scale](https://scale.com/), and I co-founded and led the [Boston University AI Society](https://buaisociety.com).
 
 Always happy to talk robot learning, machine perception, vision & imaging, or physics in general!
-
-### Stack
 
 **ML, RL and CUDA**
 <p>
@@ -17,8 +12,6 @@ Always happy to talk robot learning, machine perception, vision & imaging, or ph
   <img src="https://img.shields.io/badge/Stable--Baselines3-4A4A4A?style=flat" alt="Stable-Baselines3">
   <img src="https://img.shields.io/badge/CUDA-76B900?style=flat&logo=nvidia&logoColor=white" alt="CUDA">
 </p>
-
-**Perception, Robotics & Simulation** **
 
 <p>
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" alt="OpenCV">
@@ -31,7 +24,6 @@ Always happy to talk robot learning, machine perception, vision & imaging, or ph
   <img src="https://img.shields.io/badge/LIBERO-6750A4?style=flat" alt="LIBERO">
 </p>
 
-**Programming**
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black" alt="C">
