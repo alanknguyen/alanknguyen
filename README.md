@@ -1,10 +1,8 @@
 ### About
 
-I'm a junior research engineer at Boston University working on robot learning, robot perception, and machine vision systems. I'm advised by [Wenchao Li](https://sites.bu.edu/depend/people/wenchao-li) in the [Dependable Computing Lab](https://sites.bu.edu/depend/). Please reach out to me via email.
+I'm a junior research engineer at Boston University working on robot learning, robot perception, and machine vision systems. I'm advised by [Wenchao Li](https://sites.bu.edu/depend/people/wenchao-li) in the [Dependable Computing Lab](https://sites.bu.edu/depend/).
 
-I graduated from BU in 2025 with dual degrees in Physics and Computer Science. As an undergraduate, I was lucky to be advised by [Lei Tian](https://www.bu.edu/eng/profile/lei-tian/) in computational imaging and [Luca Dal Negro](https://www.bu.edu/eng/profile/luca-dal-negro/) in nanophotonics. I've also been an ML engineering intern at [Scale](https://scale.com/), and I co-founded and led the [Boston University AI Society](https://buaisociety.com).
-
-Always happy to talk robot learning, machine perception, vision & imaging, or physics in general!
+Visit my website: https://alanknguyen.com/
 
 **ML, RL and CUDA**
 <p>
